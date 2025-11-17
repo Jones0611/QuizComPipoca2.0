@@ -1,0 +1,313 @@
+{
+  "easy": [
+    {
+      "question": "Qual é o nome do personagem principal de Toy Story?",
+      "options": ["Woody", "Buzz", "Jessie", "Rex"],
+      "answer": "Woody"
+    },
+    {
+      "question": "Qual desses filmes é da Pixar?",
+      "options": ["Carros", "Shrek", "Madagascar", "Kung Fu Panda"],
+      "answer": "Carros"
+    },
+    {
+      "question": "Quem é o vilão principal de A Pequena Sereia?",
+      "options": ["Úrsula", "Hades", "Jafar", "Malévola"],
+      "answer": "Úrsula"
+    },
+    {
+      "question": "Quem dirige Jurassic Park?",
+      "options": ["Steven Spielberg", "James Cameron", "Christopher Nolan", "Ridley Scott"],
+      "answer": "Steven Spielberg"
+    },
+    {
+      "question": "Qual personagem é conhecido por usar um chapéu de pirata?",
+      "options": ["Jack Sparrow", "Indiana Jones", "Han Solo", "Sherlock Holmes"],
+      "answer": "Jack Sparrow"
+    },
+    {
+      "question": "Qual filme mostra brinquedos ganhando vida?",
+      "options": ["Toy Story", "Shrek", "Frozen", "Carros"],
+      "answer": "Toy Story"
+    },
+    {
+      "question": "Qual é o nome do peixinho de Procurando Nemo?",
+      "options": ["Nemo", "Dory", "Marlin", "Bruce"],
+      "answer": "Nemo"
+    },
+    {
+      "question": "Quem é o pai de Simba em O Rei Leão?",
+      "options": ["Mufasa", "Scar", "Rafiki", "Zazu"],
+      "answer": "Mufasa"
+    },
+    {
+      "question": "Qual é o nome da boneca de Woody?",
+      "options": ["Jessie", "Bo Peep", "Barbie", "Sally"],
+      "answer": "Jessie"
+    },
+    {
+      "question": "Quem canta 'Let It Go' em Frozen?",
+      "options": ["Elsa", "Anna", "Olaf", "Kristoff"],
+      "answer": "Elsa"
+    },
+    {
+      "question": "Qual desses filmes é sobre super-heróis?",
+      "options": ["Os Vingadores", "Carros", "Up", "A Bela e a Fera"],
+      "answer": "Os Vingadores"
+    },
+    {
+      "question": "Qual é o nome do robô em 'WALL-E'?",
+      "options": ["WALL-E", "EVA", "R2-D2", "BMO"],
+      "answer": "WALL-E"
+    },
+    {
+      "question": "Qual personagem é famoso por dizer 'Ao infinito e além!'?",
+      "options": ["Buzz Lightyear", "Woody", "Stitch", "Sullivan"],
+      "answer": "Buzz Lightyear"
+    },
+    {
+      "question": "Qual é o nome do ogro verde famoso da DreamWorks?",
+      "options": ["Shrek", "Hulk", "Fiona", "Donkey"],
+      "answer": "Shrek"
+    },
+    {
+      "question": "Em qual filme existe um personagem chamado 'Burro'?",
+      "options": ["Shrek", "Madagascar", "Rio", "Frozen"],
+      "answer": "Shrek"
+    },
+    {
+      "question": "Qual filme tem uma menina chamada Moana?",
+      "options": ["Moana", "Valente", "Frozen", "A Pequena Sereia"],
+      "answer": "Moana"
+    },
+    {
+      "question": "Qual animal é Alex em Madagascar?",
+      "options": ["Leão", "Hipopótamo", "Zebra", "Girafa"],
+      "answer": "Leão"
+    },
+    {
+      "question": "Qual filme tem os Minions?",
+      "options": ["Meu Malvado Favorito", "Toy Story", "Os Incríveis", "Up"],
+      "answer": "Meu Malvado Favorito"
+    },
+    {
+      "question": "Qual personagem é um peixe azul com memória curta?",
+      "options": ["Dory", "Nemo", "Bruce", "Marlin"],
+      "answer": "Dory"
+    },
+    {
+      "question": "Qual desses filmes é musical?",
+      "options": ["A Bela e a Fera", "Carros", "Shrek", "Ratatouille"],
+      "answer": "A Bela e a Fera"
+    }
+  ],
+  "medium": [
+    {
+      "question": "Qual desses filmes ganhou o Oscar de Melhor Filme?",
+      "options": ["Moonlight", "Clube da Luta", "O Rei Leão", "Coringa"],
+      "answer": "Moonlight"
+    },
+    {
+      "question": "Quem interpreta o Coringa em 'O Cavaleiro das Trevas'?",
+      "options": ["Heath Ledger", "Joaquin Phoenix", "Jared Leto", "Jack Nicholson"],
+      "answer": "Heath Ledger"
+    },
+    {
+      "question": "Qual franquia tem o personagem John Connor?",
+      "options": ["O Exterminador do Futuro", "Matrix", "RoboCop", "Alien"],
+      "answer": "O Exterminador do Futuro"
+    },
+    {
+      "question": "Qual desses filmes é dirigido por Quentin Tarantino?",
+      "options": ["Pulp Fiction", "Gladiador", "Tróia", "O Resgate do Soldado Ryan"],
+      "answer": "Pulp Fiction"
+    },
+    {
+      "question": "Em qual filme aparece o personagem 'Tyler Durden'?",
+      "options": ["Clube da Luta", "Matrix", "Seven", "O Grande Lebowski"],
+      "answer": "Clube da Luta"
+    },
+    {
+      "question": "Qual desses filmes é de Christopher Nolan?",
+      "options": ["A Origem", "Titanic", "Avatar", "Pânico"],
+      "answer": "A Origem"
+    },
+    {
+      "question": "Quem é o diretor de 'A Chegada'?",
+      "options": ["Denis Villeneuve", "Nolan", "Tarantino", "Ridley Scott"],
+      "answer": "Denis Villeneuve"
+    },
+    {
+      "question": "Qual desses filmes tem viagem no tempo?",
+      "options": ["De Volta para o Futuro", "Titanic", "Gladiador", "Rocky"],
+      "answer": "De Volta para o Futuro"
+    },
+    {
+      "question": "Quem interpreta Neo em Matrix?",
+      "options": ["Keanu Reeves", "Tom Cruise", "Brad Pitt", "Chris Evans"],
+      "answer": "Keanu Reeves"
+    },
+    {
+      "question": "Qual filme é baseado no livro de Stephen King?",
+      "options": ["O Iluminado", "Matrix", "Velozes e Furiosos", "Alien"],
+      "answer": "O Iluminado"
+    },
+    {
+      "question": "Qual filme tem a frase 'Por que tão sério?'?",
+      "options": ["Batman: O Cavaleiro das Trevas", "Coringa", "Matrix", "Pânico"],
+      "answer": "Batman: O Cavaleiro das Trevas"
+    },
+    {
+      "question": "Qual filme ganhou Melhor Ator com Leonardo DiCaprio?",
+      "options": ["O Regresso", "Titanic", "A Ilha do Medo", "Inception"],
+      "answer": "O Regresso"
+    },
+    {
+      "question": "Qual filme tem os personagens Frodo e Sam?",
+      "options": ["O Senhor dos Anéis", "Harry Potter", "Nárnia", "Star Wars"],
+      "answer": "O Senhor dos Anéis"
+    },
+    {
+      "question": "Qual desses é um filme de terror?",
+      "options": ["Invocação do Mal", "Toy Story", "Shrek", "Carros"],
+      "answer": "Invocação do Mal"
+    },
+    {
+      "question": "Quem dirige O Lobo de Wall Street?",
+      "options": ["Martin Scorsese", "Nolan", "Kubrick", "Tarantino"],
+      "answer": "Martin Scorsese"
+    },
+    {
+      "question": "Qual desses filmes é baseado em fatos reais?",
+      "options": ["A Teoria de Tudo", "Star Wars", "Shrek", "Matrix"],
+      "answer": "A Teoria de Tudo"
+    },
+    {
+      "question": "Qual personagem vive no 'Overlook Hotel'?",
+      "options": ["Jack Torrance", "Jason", "Freddy", "Michael Myers"],
+      "answer": "Jack Torrance"
+    },
+    {
+      "question": "Qual ator interpreta John Wick?",
+      "options": ["Keanu Reeves", "Tom Holland", "Matt Damon", "Chris Pratt"],
+      "answer": "Keanu Reeves"
+    },
+    {
+      "question": "Qual desses filmes se passa no espaço?",
+      "options": ["Gravidade", "Rocky", "Crepúsculo", "O Rei Leão"],
+      "answer": "Gravidade"
+    },
+    {
+      "question": "Qual é a profissão de Travis Bickle em Taxi Driver?",
+      "options": ["Taxista", "Policial", "Jornalista", "Piloto"],
+      "answer": "Taxista"
+    }
+  ],
+  "hard": [
+    {
+      "question": "Em qual ano foi lançado o primeiro filme da franquia Alien?",
+      "options": ["1979", "1983", "1975", "1981"],
+      "answer": "1979"
+    },
+    {
+      "question": "Quem compôs a trilha sonora principal de 'Interestelar'?",
+      "options": ["Hans Zimmer", "John Williams", "Howard Shore", "Alan Silvestri"],
+      "answer": "Hans Zimmer"
+    },
+    {
+      "question": "Qual é a nacionalidade do diretor Denis Villeneuve?",
+      "options": ["Canadense", "Francês", "Búlgaro", "Belga"],
+      "answer": "Canadense"
+    },
+    {
+      "question": "O que significa o título 'Parasita' no filme coreano vencedor do Oscar?",
+      "options": [
+        "A relação de dependência entre classes",
+        "Uma doença misteriosa",
+        "O nome de um personagem",
+        "Um inseto"
+      ],
+      "answer": "A relação de dependência entre classes"
+    },
+    {
+      "question": "Qual diretor é conhecido por usar longos planos-sequência e baixa iluminação?",
+      "options": ["Stanley Kubrick", "Nolan", "Tarantino", "Scorsese"],
+      "answer": "Stanley Kubrick"
+    },
+    {
+      "question": "Qual desses filmes NÃO foi dirigido por Ridley Scott?",
+      "options": ["Blade Runner", "Gladiador", "Alien", "Matrix"],
+      "answer": "Matrix"
+    },
+    {
+      "question": "Qual desses filmes é do movimento expressionista alemão?",
+      "options": ["O Gabinete do Dr. Caligari", "Cidadão Kane", "Psicose", "Metrópolis"],
+      "answer": "O Gabinete do Dr. Caligari"
+    },
+    {
+      "question": "Qual filme introduziu a técnica bullet time?",
+      "options": ["Matrix", "Tron", "Akira", "Blade Runner"],
+      "answer": "Matrix"
+    },
+    {
+      "question": "Quem dirigiu '2001: Uma Odisseia no Espaço'?",
+      "options": ["Kubrick", "Spielberg", "Cameron", "Scott"],
+      "answer": "Kubrick"
+    },
+    {
+      "question": "Qual desses filmes foi inspirado em uma obra de Philip K. Dick?",
+      "options": ["Blade Runner", "Gladiador", "Matrix", "O Exorcista"],
+      "answer": "Blade Runner"
+    },
+    {
+      "question": "Qual é o orçamento estimado de Avatar (2009)?",
+      "options": ["US$ 237 milhões", "US$ 80 milhões", "US$ 350 milhões", "US$ 120 milhões"],
+      "answer": "US$ 237 milhões"
+    },
+    {
+      "question": "Quem dirigiu 'A Vila'?",
+      "options": ["M. Night Shyamalan", "Spielberg", "Nolan", "Fincher"],
+      "answer": "M. Night Shyamalan"
+    },
+    {
+      "question": "Qual é o nome da nave em Alien?",
+      "options": ["Nostromo", "Enterprise", "Discovery One", "Serenity"],
+      "answer": "Nostromo"
+    },
+    {
+      "question": "Qual o nome da inteligência artificial de 2001?",
+      "options": ["HAL 9000", "GERTY", "JARVIS", "Ultron"],
+      "answer": "HAL 9000"
+    },
+    {
+      "question": "Quem dirigiu 'Clube da Luta'?",
+      "options": ["David Fincher", "Nolan", "Tarantino", "James Cameron"],
+      "answer": "David Fincher"
+    },
+    {
+      "question": "Qual filme venceu o Oscar de Melhor Filme em 1994?",
+      "options": ["Forrest Gump", "Pulp Fiction", "Um Sonho de Liberdade", "Quatro Casamentos e um Funeral"],
+      "answer": "Forrest Gump"
+    },
+    {
+      "question": "Quantos Oscars a trilogia Senhor dos Anéis ganhou ao todo?",
+      "options": ["17", "9", "6", "21"],
+      "answer": "17"
+    },
+    {
+      "question": "Qual desses diretores nunca ganhou um Oscar?",
+      "options": ["David Fincher", "Guillermo del Toro", "James Cameron", "Peter Jackson"],
+      "answer": "David Fincher"
+    },
+    {
+      "question": "Qual ator interpreta Andrew em Whiplash?",
+      "options": ["Miles Teller", "Ryan Gosling", "Tom Holland", "Taron Egerton"],
+      "answer": "Miles Teller"
+    },
+    {
+      "question": "Qual filme é conhecido pelo final com plot twist envolvendo identidade?",
+      "options": ["Clube da Luta", "Titanic", "Toy Story", "Avatar"],
+      "answer": "Clube da Luta"
+    }
+  ]
+}
