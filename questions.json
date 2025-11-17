@@ -1,313 +1,308 @@
 {
   "easy": [
     {
-      "question": "Qual é o nome do personagem principal de Toy Story?",
-      "options": ["Woody", "Buzz", "Jessie", "Rex"],
-      "answer": "Woody"
+      "question": "Qual ator é famoso por seus papéis em 'Missão: Impossível' e 'Top Gun'?",
+      "options": ["George Clooney", "Brad Pitt", "Will Smith", "Tom Cruise"],
+      "answer": "Tom Cruise"
     },
     {
-      "question": "Qual desses filmes é da Pixar?",
-      "options": ["Carros", "Shrek", "Madagascar", "Kung Fu Panda"],
-      "answer": "Carros"
+      "question": "Qual é o nome da escola de magia frequentada por Harry Potter?",
+      "options": ["Durmstrang", "Beauxbatons", "Hogwarts", "Ilvermorny"],
+      "answer": "Hogwarts"
     },
     {
-      "question": "Quem é o vilão principal de A Pequena Sereia?",
-      "options": ["Úrsula", "Hades", "Jafar", "Malévola"],
-      "answer": "Úrsula"
+      "question": "Qual é o nome do robô gigante transformável da franquia Transformers?",
+      "options": ["Starscream", "Bumblebee", "Optimus Prime", "Megatron"],
+      "answer": "Optimus Prime"
     },
     {
-      "question": "Quem dirige Jurassic Park?",
-      "options": ["Steven Spielberg", "James Cameron", "Christopher Nolan", "Ridley Scott"],
-      "answer": "Steven Spielberg"
+      "question": "Quem é o famoso espião britânico conhecido pelo código 007?",
+      "options": ["Jason Bourne", "Jack Ryan", "James Bond", "Ethan Hunt"],
+      "answer": "James Bond"
     },
     {
-      "question": "Qual personagem é conhecido por usar um chapéu de pirata?",
-      "options": ["Jack Sparrow", "Indiana Jones", "Han Solo", "Sherlock Holmes"],
-      "answer": "Jack Sparrow"
+      "question": "Qual filme tem a frase 'Eu sou seu pai.'?",
+      "options": ["O Senhor dos Anéis", "E.T. O Extraterrestre", "Star Wars: O Império Contra-Ataca", "Alien"],
+      "answer": "Star Wars: O Império Contra-Ataca"
     },
     {
-      "question": "Qual filme mostra brinquedos ganhando vida?",
-      "options": ["Toy Story", "Shrek", "Frozen", "Carros"],
-      "answer": "Toy Story"
+      "question": "Qual atriz interpreta Katniss Everdeen na franquia 'Jogos Vorazes'?",
+      "options": ["Emma Stone", "Shailene Woodley", "Jennifer Lawrence", "Kristen Stewart"],
+      "answer": "Jennifer Lawrence"
     },
     {
-      "question": "Qual é o nome do peixinho de Procurando Nemo?",
-      "options": ["Nemo", "Dory", "Marlin", "Bruce"],
-      "answer": "Nemo"
+      "question": "Qual desses é um filme de Natal clássico?",
+      "options": ["Sexta-feira 13", "O Iluminado", "Esqueceram de Mim", "Halloween"],
+      "answer": "Esqueceram de Mim"
     },
     {
-      "question": "Quem é o pai de Simba em O Rei Leão?",
-      "options": ["Mufasa", "Scar", "Rafiki", "Zazu"],
-      "answer": "Mufasa"
+      "question": "Qual desses animais é o mascote do filme 'Madagascar'?",
+      "options": ["Zebra", "Hipopótamo", "Leão", "Pinguim"],
+      "answer": "Pinguim"
     },
     {
-      "question": "Qual é o nome da boneca de Woody?",
-      "options": ["Jessie", "Bo Peep", "Barbie", "Sally"],
-      "answer": "Jessie"
+      "question": "Quem é o herói conhecido por lançar um escudo e ser de Nova York?",
+      "options": ["Thor", "Hulk", "Capitão América", "Homem de Ferro"],
+      "answer": "Capitão América"
     },
     {
-      "question": "Quem canta 'Let It Go' em Frozen?",
-      "options": ["Elsa", "Anna", "Olaf", "Kristoff"],
-      "answer": "Elsa"
+      "question": "Qual filme conta a história de um naufrágio famoso de 1912?",
+      "options": ["Dunkirk", "Titanic", "O Resgate do Soldado Ryan", "Pearl Harbor"],
+      "answer": "Titanic"
     },
     {
-      "question": "Qual desses filmes é sobre super-heróis?",
-      "options": ["Os Vingadores", "Carros", "Up", "A Bela e a Fera"],
-      "answer": "Os Vingadores"
+      "question": "Qual dos seguintes é um filme de super-herói da Marvel?",
+      "options": ["Mulher-Maravilha", "Homem-Aranha", "Batman", "Superman"],
+      "answer": "Homem-Aranha"
     },
     {
-      "question": "Qual é o nome do robô em 'WALL-E'?",
-      "options": ["WALL-E", "EVA", "R2-D2", "BMO"],
-      "answer": "WALL-E"
+      "question": "Em qual filme Johnny Depp interpreta um pirata chamado Jack Sparrow?",
+      "options": ["A Fantástica Fábrica de Chocolate", "Piratas do Caribe", "Alice no País das Maravilhas", "Edward Mãos de Tesoura"],
+      "answer": "Piratas do Caribe"
     },
     {
-      "question": "Qual personagem é famoso por dizer 'Ao infinito e além!'?",
-      "options": ["Buzz Lightyear", "Woody", "Stitch", "Sullivan"],
-      "answer": "Buzz Lightyear"
+      "question": "Quem é a princesa da Disney que perde um sapatinho de cristal?",
+      "options": ["Jasmine", "Bela Adormecida", "Cinderela", "Branca de Neve"],
+      "answer": "Cinderela"
     },
     {
-      "question": "Qual é o nome do ogro verde famoso da DreamWorks?",
-      "options": ["Shrek", "Hulk", "Fiona", "Donkey"],
+      "question": "Qual é o nome do ogro verde protagonista da DreamWorks?",
+      "options": ["Gollum", "Shrek", "Fiona", "Hulk"],
       "answer": "Shrek"
     },
     {
-      "question": "Em qual filme existe um personagem chamado 'Burro'?",
-      "options": ["Shrek", "Madagascar", "Rio", "Frozen"],
-      "answer": "Shrek"
+      "question": "Qual é o nome do melhor amigo de Harry Potter, conhecido por seus cabelos ruivos?",
+      "options": ["Cedrico Diggory", "Draco Malfoy", "Ron Weasley", "Neville Longbottom"],
+      "answer": "Ron Weasley"
     },
     {
-      "question": "Qual filme tem uma menina chamada Moana?",
-      "options": ["Moana", "Valente", "Frozen", "A Pequena Sereia"],
-      "answer": "Moana"
+      "question": "Quem interpretou o papel principal no filme 'O Máscara'?",
+      "options": ["Adam Sandler", "Will Ferrell", "Jim Carrey", "Ben Stiller"],
+      "answer": "Jim Carrey"
     },
     {
-      "question": "Qual animal é Alex em Madagascar?",
-      "options": ["Leão", "Hipopótamo", "Zebra", "Girafa"],
-      "answer": "Leão"
+      "question": "Qual é o nome do cachorro que acompanha Scooby-Doo?",
+      "options": ["Salsicha", "Fred", "Velma", "Daphne"],
+      "answer": "Salsicha"
     },
     {
-      "question": "Qual filme tem os Minions?",
-      "options": ["Meu Malvado Favorito", "Toy Story", "Os Incríveis", "Up"],
-      "answer": "Meu Malvado Favorito"
+      "question": "Qual filme se passa em um planeta chamado Pandora e apresenta 'Avatares'?",
+      "options": ["Interstelar", "Avatar", "Star Trek", "Guardiões da Galáxia"],
+      "answer": "Avatar"
     },
     {
-      "question": "Qual personagem é um peixe azul com memória curta?",
-      "options": ["Dory", "Nemo", "Bruce", "Marlin"],
-      "answer": "Dory"
+      "question": "Qual é o nome da boneca que se transforma em um brinquedo assustador em um filme de terror?",
+      "options": ["Regan", "Annabelle", "Chucky", "Leatherface"],
+      "answer": "Annabelle"
     },
     {
-      "question": "Qual desses filmes é musical?",
-      "options": ["A Bela e a Fera", "Carros", "Shrek", "Ratatouille"],
-      "answer": "A Bela e a Fera"
+      "question": "Quem é o famoso robô de 'Star Wars' que é dourado e fala de forma cerimoniosa?",
+      "options": ["Stormtrooper", "R2-D2", "BB-8", "C-3PO"],
+      "answer": "C-3PO"
     }
   ],
   "medium": [
     {
-      "question": "Qual desses filmes ganhou o Oscar de Melhor Filme?",
-      "options": ["Moonlight", "Clube da Luta", "O Rei Leão", "Coringa"],
-      "answer": "Moonlight"
+      "question": "Qual filme de Alfred Hitchcock é conhecido pela famosa cena do chuveiro?",
+      "options": ["Festim Diabólico", "Janela Indiscreta", "Os Pássaros", "Psicose"],
+      "answer": "Psicose"
     },
     {
-      "question": "Quem interpreta o Coringa em 'O Cavaleiro das Trevas'?",
-      "options": ["Heath Ledger", "Joaquin Phoenix", "Jared Leto", "Jack Nicholson"],
-      "answer": "Heath Ledger"
+      "question": "Em qual filme Jack Nicholson faz o papel do ditador Coronel Nathan R. Jessup?",
+      "options": ["O Iluminado", "Melhor é Impossível", "Chinatown", "Questão de Honra"],
+      "answer": "Questão de Honra"
     },
     {
-      "question": "Qual franquia tem o personagem John Connor?",
-      "options": ["O Exterminador do Futuro", "Matrix", "RoboCop", "Alien"],
-      "answer": "O Exterminador do Futuro"
+      "question": "Quem ganhou o Oscar de Melhor Diretor por 'Gravidade'?",
+      "options": ["Damien Chazelle", "Guillermo del Toro", "Alfonso Cuarón", "Alejandro G. Iñárritu"],
+      "answer": "Alfonso Cuarón"
     },
     {
-      "question": "Qual desses filmes é dirigido por Quentin Tarantino?",
-      "options": ["Pulp Fiction", "Gladiador", "Tróia", "O Resgate do Soldado Ryan"],
-      "answer": "Pulp Fiction"
+      "question": "Qual filme de 1999 é famoso pelo seu estilo de filmagem 'found footage'?",
+      "options": ["Clube da Luta", "O Sexto Sentido", "A Bruxa de Blair", "Beleza Americana"],
+      "answer": "A Bruxa de Blair"
     },
     {
-      "question": "Em qual filme aparece o personagem 'Tyler Durden'?",
-      "options": ["Clube da Luta", "Matrix", "Seven", "O Grande Lebowski"],
-      "answer": "Clube da Luta"
+      "question": "Qual filme tem o personagem Max Rockatansky em um cenário pós-apocalíptico?",
+      "options": ["O Livro de Eli", "Blade Runner", "Mad Max", "Waterworld"],
+      "answer": "Mad Max"
     },
     {
-      "question": "Qual desses filmes é de Christopher Nolan?",
-      "options": ["A Origem", "Titanic", "Avatar", "Pânico"],
-      "answer": "A Origem"
+      "question": "Qual diretor é conhecido por filmes com muita ação em câmera lenta e uso de músicas clássicas?",
+      "options": ["Peter Berg", "Zack Snyder", "Guy Ritchie", "Michael Bay"],
+      "answer": "Zack Snyder"
     },
     {
-      "question": "Quem é o diretor de 'A Chegada'?",
-      "options": ["Denis Villeneuve", "Nolan", "Tarantino", "Ridley Scott"],
-      "answer": "Denis Villeneuve"
+      "question": "Qual ator interpreta o agente secreto 'R' na franquia Kingsman?",
+      "options": ["Colin Firth", "Mark Strong", "Hugh Jackman", "Taron Egerton"],
+      "answer": "Taron Egerton"
     },
     {
-      "question": "Qual desses filmes tem viagem no tempo?",
-      "options": ["De Volta para o Futuro", "Titanic", "Gladiador", "Rocky"],
-      "answer": "De Volta para o Futuro"
+      "question": "Qual atriz ganhou um Oscar por seu papel como a Rainha Elizabeth II em 'A Rainha'?",
+      "options": ["Nicole Kidman", "Meryl Streep", "Cate Blanchett", "Helen Mirren"],
+      "answer": "Helen Mirren"
     },
     {
-      "question": "Quem interpreta Neo em Matrix?",
-      "options": ["Keanu Reeves", "Tom Cruise", "Brad Pitt", "Chris Evans"],
-      "answer": "Keanu Reeves"
+      "question": "Qual filme de 1993 dirigido por Steven Spielberg trata do Holocausto?",
+      "options": ["Amistad", "Munique", "O Resgate do Soldado Ryan", "A Lista de Schindler"],
+      "answer": "A Lista de Schindler"
     },
     {
-      "question": "Qual filme é baseado no livro de Stephen King?",
-      "options": ["O Iluminado", "Matrix", "Velozes e Furiosos", "Alien"],
-      "answer": "O Iluminado"
+      "question": "Qual desses personagens tem a frase de efeito 'Yippee-ki-yay'?",
+      "options": ["Indiana Jones", "Tony Stark", "Rocky Balboa", "John McClane (Duro de Matar)"],
+      "answer": "John McClane (Duro de Matar)"
     },
     {
-      "question": "Qual filme tem a frase 'Por que tão sério?'?",
-      "options": ["Batman: O Cavaleiro das Trevas", "Coringa", "Matrix", "Pânico"],
-      "answer": "Batman: O Cavaleiro das Trevas"
+      "question": "Em 'O Poderoso Chefão', qual é o nome do personagem interpretado por Marlon Brando?",
+      "options": ["Michael Corleone", "Tom Hagen", "Vito Corleone", "Sonny Corleone"],
+      "answer": "Vito Corleone"
     },
     {
-      "question": "Qual filme ganhou Melhor Ator com Leonardo DiCaprio?",
-      "options": ["O Regresso", "Titanic", "A Ilha do Medo", "Inception"],
-      "answer": "O Regresso"
+      "question": "Qual dos seguintes filmes não foi dirigido por Stanley Kubrick?",
+      "options": ["Laranja Mecânica", "O Iluminado", "2001: Uma Odisseia no Espaço", "Taxi Driver"],
+      "answer": "Taxi Driver"
     },
     {
-      "question": "Qual filme tem os personagens Frodo e Sam?",
-      "options": ["O Senhor dos Anéis", "Harry Potter", "Nárnia", "Star Wars"],
-      "answer": "O Senhor dos Anéis"
+      "question": "Qual filme ganhou o Oscar de Melhor Filme em 2004?",
+      "options": ["Menina de Ouro", "Gladiador", "O Senhor dos Anéis: O Retorno do Rei", "Chicago"],
+      "answer": "Menina de Ouro"
     },
     {
-      "question": "Qual desses é um filme de terror?",
-      "options": ["Invocação do Mal", "Toy Story", "Shrek", "Carros"],
-      "answer": "Invocação do Mal"
+      "question": "Qual ator interpreta o agente secreto James Bond na maioria dos filmes?",
+      "options": ["Daniel Craig", "Sean Connery", "Roger Moore", "Pierce Brosnan"],
+      "answer": "Sean Connery"
     },
     {
-      "question": "Quem dirige O Lobo de Wall Street?",
-      "options": ["Martin Scorsese", "Nolan", "Kubrick", "Tarantino"],
-      "answer": "Martin Scorsese"
+      "question": "Qual dos filmes a seguir é um faroeste clássico dirigido por Sergio Leone?",
+      "options": ["Três Homens em Conflito", "Sem Perdão", "Os Sete Magníficos", "Butch Cassidy"],
+      "answer": "Três Homens em Conflito"
     },
     {
-      "question": "Qual desses filmes é baseado em fatos reais?",
-      "options": ["A Teoria de Tudo", "Star Wars", "Shrek", "Matrix"],
-      "answer": "A Teoria de Tudo"
+      "question": "Qual filme de ficção científica apresenta um protagonista que repete o mesmo dia inúmeras vezes?",
+      "options": ["Feitiço do Tempo", "Primer", "Donnie Darko", "No Limite do Amanhã"],
+      "answer": "Feitiço do Tempo"
     },
     {
-      "question": "Qual personagem vive no 'Overlook Hotel'?",
-      "options": ["Jack Torrance", "Jason", "Freddy", "Michael Myers"],
-      "answer": "Jack Torrance"
+      "question": "Quem é o diretor conhecido por seu uso de diálogos rápidos e cheios de referências na cultura pop, como em 'Cães de Aluguel'?",
+      "options": ["Paul Thomas Anderson", "Quentin Tarantino", "Guy Ritchie", "Wes Anderson"],
+      "answer": "Quentin Tarantino"
     },
     {
-      "question": "Qual ator interpreta John Wick?",
-      "options": ["Keanu Reeves", "Tom Holland", "Matt Damon", "Chris Pratt"],
-      "answer": "Keanu Reeves"
+      "question": "Qual filme de 1975 dirigido por Steven Spielberg é considerado o primeiro 'Blockbuster' de verão?",
+      "options": ["Os Caçadores da Arca Perdida", "Tubarão", "Jurassic Park", "Encontros Imediatos de Terceiro Grau"],
+      "answer": "Tubarão"
     },
     {
-      "question": "Qual desses filmes se passa no espaço?",
-      "options": ["Gravidade", "Rocky", "Crepúsculo", "O Rei Leão"],
-      "answer": "Gravidade"
+      "question": "Qual atriz interpretou a personagem Ellen Ripley na franquia 'Alien'?",
+      "options": ["Linda Hamilton", "Jodie Foster", "Sigourney Weaver", "Jamie Lee Curtis"],
+      "answer": "Sigourney Weaver"
     },
     {
-      "question": "Qual é a profissão de Travis Bickle em Taxi Driver?",
-      "options": ["Taxista", "Policial", "Jornalista", "Piloto"],
-      "answer": "Taxista"
+      "question": "Em qual filme Tom Hanks interpreta um homem com uma caixa de chocolates?",
+      "options": ["O Terminal", "Náufrago", "Filadélfia", "Forrest Gump"],
+      "answer": "Forrest Gump"
     }
   ],
   "hard": [
     {
-      "question": "Em qual ano foi lançado o primeiro filme da franquia Alien?",
-      "options": ["1979", "1983", "1975", "1981"],
-      "answer": "1979"
+      "question": "Qual filme de 1968 marcou o fim do Código Hays (código de censura da indústria cinematográfica americana)?",
+      "options": ["2001: Uma Odisseia no Espaço", "Bonnie e Clyde", "O Formigável", "A Noite dos Mortos-Vivos"],
+      "answer": "A Noite dos Mortos-Vivos"
     },
     {
-      "question": "Quem compôs a trilha sonora principal de 'Interestelar'?",
-      "options": ["Hans Zimmer", "John Williams", "Howard Shore", "Alan Silvestri"],
-      "answer": "Hans Zimmer"
+      "question": "Qual filme de Orson Welles é famoso por ser um dos poucos a ter três finais diferentes?",
+      "options": ["A Dama de Xangai", "Soberba", "Sr. Arkadin", "O Terceiro Homem"],
+      "answer": "Sr. Arkadin"
     },
     {
-      "question": "Qual é a nacionalidade do diretor Denis Villeneuve?",
-      "options": ["Canadense", "Francês", "Búlgaro", "Belga"],
-      "answer": "Canadense"
+      "question": "Quem é o teórico de cinema que desenvolveu o conceito de 'Auteur' (o diretor como autor do filme)?",
+      "options": ["Jean-Luc Godard", "Serge Eisenstein", "François Truffaut", "André Bazin"],
+      "answer": "François Truffaut"
     },
     {
-      "question": "O que significa o título 'Parasita' no filme coreano vencedor do Oscar?",
-      "options": [
-        "A relação de dependência entre classes",
-        "Uma doença misteriosa",
-        "O nome de um personagem",
-        "Um inseto"
-      ],
-      "answer": "A relação de dependência entre classes"
+      "question": "Qual é o nome do diretor italiano conhecido por seu uso do 'neo-realismo', como em 'Ladrões de Bicicleta'?",
+      "options": ["Federico Fellini", "Vittorio De Sica", "Michelangelo Antonioni", "Roberto Rossellini"],
+      "answer": "Vittorio De Sica"
     },
     {
-      "question": "Qual diretor é conhecido por usar longos planos-sequência e baixa iluminação?",
-      "options": ["Stanley Kubrick", "Nolan", "Tarantino", "Scorsese"],
-      "answer": "Stanley Kubrick"
+      "question": "Em qual filme a atriz Holly Hunter usa apenas a voz para se comunicar, ganhando o Oscar de Melhor Atriz?",
+      "options": ["A Cor Púrpura", "O Piano", "O Silêncio dos Inocentes", "Fogo contra Fogo"],
+      "answer": "O Piano"
     },
     {
-      "question": "Qual desses filmes NÃO foi dirigido por Ridley Scott?",
-      "options": ["Blade Runner", "Gladiador", "Alien", "Matrix"],
-      "answer": "Matrix"
+      "question": "Qual é a cidade que o protagonista de 'Casablanca' tenta fugir?",
+      "options": ["Casablanca", "Tânger", "Paris", "Lisboa"],
+      "answer": "Lisboa"
     },
     {
-      "question": "Qual desses filmes é do movimento expressionista alemão?",
-      "options": ["O Gabinete do Dr. Caligari", "Cidadão Kane", "Psicose", "Metrópolis"],
-      "answer": "O Gabinete do Dr. Caligari"
+      "question": "Qual diretor é conhecido por seu uso de cores vibrantes e simetria visual, como em 'O Grande Hotel Budapeste'?",
+      "options": ["Michel Gondry", "Terry Gilliam", "Wes Anderson", "Jean-Pierre Jeunet"],
+      "answer": "Wes Anderson"
     },
     {
-      "question": "Qual filme introduziu a técnica bullet time?",
-      "options": ["Matrix", "Tron", "Akira", "Blade Runner"],
-      "answer": "Matrix"
+      "question": "Qual filme de 1980, dirigido por Martin Scorsese, é baseado na história de vida do boxeador Jake LaMotta?",
+      "options": ["O Rei da Comédia", "Os Bons Companheiros", "Touro Indomável", "Taxi Driver"],
+      "answer": "Touro Indomável"
     },
     {
-      "question": "Quem dirigiu '2001: Uma Odisseia no Espaço'?",
-      "options": ["Kubrick", "Spielberg", "Cameron", "Scott"],
-      "answer": "Kubrick"
+      "question": "Quem é o único ator a ganhar o Oscar de Melhor Ator e Melhor Ator Coadjuvante por interpretar o mesmo personagem ('Hulk') em filmes diferentes?",
+      "options": ["Christian Bale", "Edward Norton", "Não se aplica. O Oscar é por ator, não por personagem.", "Mark Ruffalo"],
+      "answer": "Não se aplica. O Oscar é por ator, não por personagem."
     },
     {
-      "question": "Qual desses filmes foi inspirado em uma obra de Philip K. Dick?",
-      "options": ["Blade Runner", "Gladiador", "Matrix", "O Exorcista"],
+      "question": "Qual é a famosa frase dita por Scarlett O'Hara no filme '...E o Vento Levou' (1939)?",
+      "options": ["Com grandes poderes vêm grandes responsabilidades.", "Eu voltarei.", "Francamente, minha querida, eu não dou a mínima.", "Amanhã é um novo dia."],
+      "answer": "Francamente, minha querida, eu não dou a mínima."
+    },
+    {
+      "question": "Qual filme de ficção científica de 1982 apresenta replicantes e se passa em uma Los Angeles distópica?",
+      "options": ["O Enigma de Outro Mundo", "Tron", "Blade Runner", "E.T. O Extraterrestre"],
       "answer": "Blade Runner"
     },
     {
-      "question": "Qual é o orçamento estimado de Avatar (2009)?",
-      "options": ["US$ 237 milhões", "US$ 80 milhões", "US$ 350 milhões", "US$ 120 milhões"],
-      "answer": "US$ 237 milhões"
+      "question": "Qual diretor é conhecido pelo conceito de 'suspense puro' e seus 'MacGuffins' (objetos que movem a trama)?",
+      "options": ["Brian De Palma", "Fritz Lang", "Billy Wilder", "Alfred Hitchcock"],
+      "answer": "Alfred Hitchcock"
     },
     {
-      "question": "Quem dirigiu 'A Vila'?",
-      "options": ["M. Night Shyamalan", "Spielberg", "Nolan", "Fincher"],
-      "answer": "M. Night Shyamalan"
+      "question": "Qual atriz interpretou Norma Desmond, a ex-estrela do cinema mudo, em 'Crepúsculo dos Deuses'?",
+      "options": ["Bette Davis", "Joan Crawford", "Greta Garbo", "Gloria Swanson"],
+      "answer": "Gloria Swanson"
     },
     {
-      "question": "Qual é o nome da nave em Alien?",
-      "options": ["Nostromo", "Enterprise", "Discovery One", "Serenity"],
-      "answer": "Nostromo"
+      "question": "Qual foi o primeiro filme não inglês a ganhar o Oscar de Melhor Filme Internacional?",
+      "options": ["Fanny e Alexander", "Roma", "Parasita", "O Tigre e o Dragão"],
+      "answer": "Parasita"
     },
     {
-      "question": "Qual o nome da inteligência artificial de 2001?",
-      "options": ["HAL 9000", "GERTY", "JARVIS", "Ultron"],
-      "answer": "HAL 9000"
+      "question": "Qual é o nome da técnica de iluminação em que apenas metade do rosto é iluminado, frequentemente usada em filmes Noir?",
+      "options": ["Rembrandt Lighting", "Low-key Lighting", "Chiaroscuro", "Claro-escuro"],
+      "answer": "Chiaroscuro"
     },
     {
-      "question": "Quem dirigiu 'Clube da Luta'?",
-      "options": ["David Fincher", "Nolan", "Tarantino", "James Cameron"],
-      "answer": "David Fincher"
+      "question": "Qual é o nome do diretor do documentário 'Shoah', um dos mais longos e importantes sobre o Holocausto?",
+      "options": ["Frederick Wiseman", "Agnès Varda", "Marcel Ophüls", "Claude Lanzmann"],
+      "answer": "Claude Lanzmann"
     },
     {
-      "question": "Qual filme venceu o Oscar de Melhor Filme em 1994?",
-      "options": ["Forrest Gump", "Pulp Fiction", "Um Sonho de Liberdade", "Quatro Casamentos e um Funeral"],
-      "answer": "Forrest Gump"
+      "question": "Qual filme de ficção científica de 1968, baseado em um romance de Pierre Boulle, chocou o público com seu final?",
+      "options": ["Fahrenheit 451", "O Planeta dos Macacos", "2001: Uma Odisseia no Espaço", "Barbarella"],
+      "answer": "O Planeta dos Macacos"
     },
     {
-      "question": "Quantos Oscars a trilogia Senhor dos Anéis ganhou ao todo?",
-      "options": ["17", "9", "6", "21"],
-      "answer": "17"
+      "question": "O que o 'MacGuffin' no filme 'Pulp Fiction' é conhecido por ser?",
+      "options": ["Um relógio de ouro", "Um par de tênis", "Uma maleta misteriosa e brilhante", "Um anel de diamante"],
+      "answer": "Uma maleta misteriosa e brilhante"
     },
     {
-      "question": "Qual desses diretores nunca ganhou um Oscar?",
-      "options": ["David Fincher", "Guillermo del Toro", "James Cameron", "Peter Jackson"],
-      "answer": "David Fincher"
+      "question": "Qual filme de Akira Kurosawa foi refilmado por Hollywood como 'Sete Homens e Um Destino'?",
+      "options": ["Rashomon", "Yojimbo", "Trono Manchado de Sangue", "Os Sete Samurais"],
+      "answer": "Os Sete Samurais"
     },
     {
-      "question": "Qual ator interpreta Andrew em Whiplash?",
-      "options": ["Miles Teller", "Ryan Gosling", "Tom Holland", "Taron Egerton"],
-      "answer": "Miles Teller"
-    },
-    {
-      "question": "Qual filme é conhecido pelo final com plot twist envolvendo identidade?",
-      "options": ["Clube da Luta", "Titanic", "Toy Story", "Avatar"],
-      "answer": "Clube da Luta"
+      "question": "Qual é o nome da atriz que interpreta a personagem Furiosa em 'Mad Max: Estrada da Fúria'?",
+      "options": ["Naomi Watts", "Rosie Huntington-Whiteley", "Emily Blunt", "Charlize Theron"],
+      "answer": "Charlize Theron"
     }
   ]
 }
